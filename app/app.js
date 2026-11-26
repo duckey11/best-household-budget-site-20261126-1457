@@ -331,7 +331,7 @@
     view.innerHTML =
       '<section class="page-head"><h2>Savings goals</h2>' +
       '<p>' + HL.money(totalSaved, 0) + ' saved toward ' + HL.money(totalTarget, 0) + ' across three goals. ' +
-      'Money added here stays counted until you reset your edits.</p></section>' +
+      'Deposits you add are saved on this device and keep counting toward each goal until you reset your edits.</p></section>' +
       '<section class="goal-grid">' + cards + '</section>' +
       '<p class="form-note" id="goalNote" role="status"></p>';
 
