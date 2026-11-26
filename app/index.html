@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth & Ledger keeps one family's household budget in order: spending, bills, budgets and savings goals, all in one place.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3 28 13v13a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V13L16 3z" fill="#f6efe3"/><path d="M11 26v-8a5 5 0 0 1 10 0v8h-4v-6a1 1 0 0 0-2 0v6h-4z" fill="#c65d3b"/></svg>
+      </span>
+      <span class="brand-text"><strong>Hearth &amp; Ledger</strong><small>The Alvarez household budget</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+    <label class="month-picker">Month
+      <select id="monthSelect" aria-label="Month"></select>
+    </label>
+  </div>
+</header>
+
+<main id="view" class="page"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>Hearth &amp; Ledger is a household budget kept by the Alvarez family. Every figure on this site comes from their real November and October 2026 spending, and every edit you make is saved only in this browser.</p>
+    <p><button type="button" class="btn small" id="resetEdits">Reset my edits</button></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
