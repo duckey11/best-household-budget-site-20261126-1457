@@ -170,7 +170,7 @@
         HL.money(shownTotal) + ' shown, ' + HL.money(monthTotal) + ' spent in the month.</p>' +
       '<div class="tx-tools">' +
         '<label>Category <select id="txCategory"><option value="all">All categories</option>' + categoryOptions(txFilter === 'all' ? '' : txFilter) + '</select></label>' +
-        '<label>Search <input id="txSearch" type="search" placeholder="Merchant or date, e.g. Shell" value="' + esc(txSearch) + '"></label>' +
+        '<label>Search <input id="txSearch" type="search" placeholder="Merchant, e.g. Shell" value="' + esc(txSearch) + '"></label>' +
       '</div>' +
       '<div class="table-wrap"><table class="tx-table"><thead><tr><th>Date</th><th>Merchant</th><th>Category</th><th class="num">Amount</th><th></th></tr></thead>' +
       '<tbody>' + (rows || '<tr><td colspan="5">No transactions match. Try a different search or category.</td></tr>') + '</tbody></table></div>' +
